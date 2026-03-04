@@ -1,0 +1,5 @@
+what is ai | Artificial Intelligence is simulation of human intelligence by machines.
+what is java | Java is a powerful object-oriented programming language.
+who are you | I am a Java AI Chatbot created using NLP.
+how are you | I am functioning perfectly!
+hello | Hi there! How can I help you?
